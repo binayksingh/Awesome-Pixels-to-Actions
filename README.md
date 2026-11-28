@@ -4,7 +4,7 @@ A curated, continuously updated list of papers on **spatiotemporal understanding
 
 > **From Pixels to Actions: A Comprehensive Review of Spatiotemporal Understanding from Visual Perception to Vision-Language-Action Models.**
 > Binay Kumar Singh and Niels Da Vitoria Lobo. *Journal of Imaging* (MDPI), Special Issue "From Visual Perception to Spatiotemporal Understanding" (under review).
-> [Paper link — to be added on publication]
+> [https://doi.org/10.20944/preprints202611.2452.v1]
 
 ![P2A overview](graphical_abstract.png)
 
