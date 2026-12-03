@@ -4,6 +4,10 @@ title: "Awesome Pixels-to-Actions: a curated list for the P2A hierarchy of spati
 type: dataset
 repository-code: "https://github.com/binayksingh/Awesome-Pixels-to-Actions"
 license: CC0-1.0
+identifiers:
+  - type: doi
+    value: "10.20944/preprints202611.2452.v1"
+    description: "Preprint of the accompanying review (Preprints.org)"
 authors:
   - family-names: "Singh"
     given-names: "Binay Kumar"
@@ -21,4 +25,4 @@ preferred-citation:
       given-names: "Niels"
   journal: "Journal of Imaging"
   year: 2026
-  notes: "Under review. Update volume, pages and DOI on publication."
+  notes: "Under review. Preprint: doi:10.20944/preprints202611.2452.v1. Update volume, pages and DOI on publication."
